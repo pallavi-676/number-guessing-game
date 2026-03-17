@@ -44,19 +44,19 @@ number-guessing-game/
 2. Clone this repository:
 
 ```
-git clone https://github.com/pallavi-676/num-guessing-game.git
+git clone https://github.com/pallavi-676/number-guessing-game.git
 ```
 
 3. Navigate to the project folder:
 
 ```
-cd num-guessing-game
+cd number-guessing-game
 ```
 
 4. Run the program:
 
 ```
-python num_guessing_game.py
+python number_guessing_game.py
 ```
 
 ---
